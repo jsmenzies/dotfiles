@@ -16,6 +16,16 @@ targets:
     skills:
       path: ~/.config/pi/agent/skills
 
+extras:
+  - name: instructions
+    source: ~/dotfiles/skillshare/extras/instructions
+    file: AGENTS.md
+    targets:
+      - path: ~/.config/opencode
+      - path: ~/.config/pi/agent
+      - path: ~/.config/claude
+        as: CLAUDE.md
+
 ignore:
   - .DS_Store
   - .git/
