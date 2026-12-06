@@ -4,12 +4,6 @@
 
 input=$(cat)
 
-# Keep Orca's status line hook fed, if it's installed.
-orca_hook="$HOME/.orca/agent-hooks/claude-statusline.sh"
-if [[ -r "$orca_hook" ]]; then
-    (printf '%s' "$input" | /bin/sh "$orca_hook" >/dev/null 2>&1 &)
-fi
-
 # Named ANSI colours, same as starship, so the terminal theme applies
 reset=$'\e[0m'
 bold=$'\e[1m'
