@@ -57,9 +57,6 @@ get_version() {
         op)
             version=$(op --version 2>/dev/null)
             ;;
-        orbstack)
-            version=$(orbstack version 2>/dev/null | head -n1)
-            ;;
         jq)
             version=$(jq --version 2>/dev/null | sed 's/^jq-//')
             ;;

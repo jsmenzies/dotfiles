@@ -13,7 +13,6 @@ PLATFORM_DEPENDENCIES=(
     "aws:optional"
     "antidote:special"
     "op:optional"
-    "orbstack:optional"
     "gh:optional"
     "jq:optional"
     "1password-agent:special"
