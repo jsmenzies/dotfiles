@@ -6,6 +6,9 @@ sources:
 mode: merge
 
 targets:
+  antigravity-cli:
+    skills:
+      path: ~/.gemini/antigravity-cli/skills
   claude:
     skills:
       path: ~/.config/claude/skills
