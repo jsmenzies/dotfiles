@@ -1,0 +1,48 @@
+[bootstrap.brew]
+homebrew_metadata = true
+
+[bootstrap.packages]
+"brew:antidote" = { os = "macos" }
+"brew:bat" = { os = "macos" }
+"brew:carapace" = { os = "macos" }
+"brew:cloudflared" = { os = "macos" }
+"brew:dust" = { os = "macos" }
+"brew:eza" = { os = "macos" }
+"brew:ffmpeg" = { os = "macos" }
+"brew:fzf" = { os = "macos" }
+"brew:gh" = { os = "macos" }
+"brew:herdr" = { os = "macos" }
+"brew:imagemagick" = { os = "macos" }
+"brew:jq" = { os = "macos" }
+"brew:mole" = { os = "macos" }
+"brew:ripgrep" = { os = "macos" }
+"brew:starship" = { os = "macos" }
+"brew:zoxide" = { os = "macos" }
+
+"brew-cask:android-platform-tools" = { os = "macos" }
+"brew-cask:font-meslo-for-powerlevel10k" = { os = "macos" }
+"brew-cask:jsmenzies/tap/fresh" = { os = "macos" }
+"brew-cask:thsnkhn/harbor/harbor" = { os = "macos" }
+"brew-cask:rectangle" = { os = "macos" }
+"brew-cask:tinycast" = { os = "macos" }
+"brew-cask:vlc" = { os = "macos" }
+
+[dotfiles]
+"~/.config/mise/config.toml" = "mise/global.toml"
+"~/.config/claude/settings.json/shared" = { source = "claude/settings.json", merge = true }
+"~/.zshenv" = "zsh/main.zshenv"
+"~/.config/zsh" = { source = "zsh/config", mode = "symlink-each" }
+"~/.config/git/config" = "git/.gitconfig"
+"~/.config/starship.toml" = "starship/starship.toml"
+"~/.config/ghostty/themes/argonaut" = "themes/rex/argonaut"
+"~/.config/ghostty/config" = "ghostty/config"
+"~/.config/opencode/themes/ghostty.json" = "opencode/ghostty.json"
+"~/.config/opencode/themes/argonaut.json" = "themes/opencode/argonaut.json"
+"~/.config/opencode/themes/argonaut-v2.json" = "themes/opencode/argonaut-v2.json"
+"~/.config/opencode/opencode.json" = "opencode/opencode.json"
+"~/.config/pi/agent/settings.json" = "pi/settings.json"
+"~/.config/pi/agent/themes" = "pi/themes"
+"~/.config/pi/agent/extensions" = "pi/extensions"
+"~/.config/pi/agent/mcp.json" = "pi/mcp.json"
+"~/.config/skillshare/config.yaml" = "skillshare/global.yaml"
+"~/.config/claude/statusline.sh" = "claude/statusline.sh"

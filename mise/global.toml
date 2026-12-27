@@ -1,0 +1,21 @@
+[tools]
+1password = "latest"
+antigravity-cli = "latest"
+"aqua:aws/session-manager-plugin" = "latest"
+aws-cli = { version = "latest", symlink_bins = "true" }
+bun = "latest"
+claude-code = "latest"
+"github:runkids/skillshare" = "latest"
+node = "latest"
+opencode = "latest"
+pi = "latest"
+rclone = "1.76.0"
+sentry-cli = "latest"
+stripe = "latest"
+wrangler = { version = "latest", allow_builds = ["esbuild", "sharp", "workerd"] }
+
+[env]
+DISABLE_AUTOUPDATER = "1"
+
+[settings]
+self_update.auto = true
