@@ -1,3 +1,6 @@
+[tool_alias.fresh]
+backend = "github:jsmenzies/fresh"
+
 [tools]
 1password = "latest"
 antigravity-cli = "latest"
@@ -5,6 +8,7 @@ antigravity-cli = "latest"
 aws-cli = { version = "latest", symlink_bins = "true" }
 bun = "latest"
 claude-code = "latest"
+fresh = "latest"
 "github:runkids/skillshare" = "latest"
 node = "latest"
 opencode = "latest"

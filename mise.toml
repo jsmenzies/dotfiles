@@ -21,7 +21,6 @@ homebrew_metadata = true
 
 "brew-cask:android-platform-tools" = { os = "macos" }
 "brew-cask:font-meslo-for-powerlevel10k" = { os = "macos" }
-"brew-cask:jsmenzies/tap/fresh" = { os = "macos" }
 "brew-cask:thsnkhn/harbor/harbor" = { os = "macos" }
 "brew-cask:rectangle" = { os = "macos" }
 "brew-cask:tinycast" = { os = "macos" }
