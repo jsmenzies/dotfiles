@@ -33,9 +33,9 @@ homebrew_metadata = true
 "~/.config/zsh" = { source = "zsh/config", mode = "symlink-each" }
 "~/.config/git/config" = "git/.gitconfig"
 "~/.config/starship.toml" = "starship/starship.toml"
-"~/.config/ghostty/themes/argonaut" = "themes/rex/argonaut"
+"~/.config/ghostty/themes/argonaut" = "themes/ghostty/argonaut"
 "~/.config/ghostty/config" = "ghostty/config"
-"~/.config/opencode/themes/ghostty.json" = "opencode/ghostty.json"
+"~/.config/opencode/themes/ghostty.json" = "themes/opencode/argonaut.json"
 "~/.config/opencode/themes/argonaut.json" = "themes/opencode/argonaut.json"
 "~/.config/opencode/themes/argonaut-v2.json" = "themes/opencode/argonaut-v2.json"
 "~/.config/opencode/opencode.json" = "opencode/opencode.json"
