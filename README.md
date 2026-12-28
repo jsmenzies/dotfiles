@@ -22,6 +22,8 @@ mise bootstrap
 
 Open a new Zsh terminal. Run `gh auth login` if needed so mise can use GitHub CLI credentials.
 
+For project tools in Claude Code, OpenCode and Pi, see [Agent shells](agent-shells.md).
+
 ## Maintenance
 
 From `~/dotfiles`:
