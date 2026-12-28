@@ -20,20 +20,25 @@ showpath() {
 }
 
 upgrade() {
+  local failed=0
   if (( $# )); then
     print -u2 'Usage: upgrade'
     return 2
   fi
   if [[ $OSTYPE == linux* ]] && (( $+commands[apt-get] )); then
-    sudo apt-get update && sudo apt-get upgrade -y || return $?
+    sudo apt-get update && sudo apt-get upgrade -y || failed=$?
+    (( failed == 130 )) && return 130
   fi
   if (( $+commands[brew] )); then
-    brew update && brew upgrade || return $?
+    brew update && brew upgrade || failed=$?
+    (( failed == 130 )) && return 130
   fi
-  mise upgrade --global || return $?
+  mise upgrade --global || failed=$?
+  (( failed == 130 )) && return 130
   if (( $+functions[antidote] )); then
-    antidote update --bundles
+    antidote update --bundles || failed=$?
   fi
+  return $failed
 }
 
 cleanup() {
