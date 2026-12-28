@@ -32,7 +32,6 @@ root = "{{ config_root }}"
 [dotfile_groups.config]
 target = "~/.config"
 manifest = "git"
-exclude = ["pi/agent/extensions/.gitkeep"]
 
 [dotfiles]
 "~/.zshenv" = "zshenv"
