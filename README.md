@@ -4,7 +4,7 @@ Zsh and development tools for Apple Silicon Macs. Requires Git, Homebrew and mis
 
 ## Bootstrap
 
-Skillshare expects the checkout at `~/dotfiles`. Review `mise.toml` and `mise/global.toml` before trusting the checkout.
+Mise and Skillshare expect the checkout at `~/dotfiles`. Review `mise.toml` and `config/mise/config.toml` before trusting the checkout.
 
 ```sh
 git clone https://github.com/jsmenzies/dotfiles.git ~/dotfiles
@@ -27,6 +27,7 @@ Open a new Zsh terminal.
 
 From `~/dotfiles`:
 
+- Mirror `~/.config` under `config/`. Stage new files with `git add` so mise can link them. Claude's shared settings merge separately into `~/.config/claude/settings.json`.
 - `upgrade` updates Homebrew packages, global mise tools and Antidote bundles.
 - `cleanup --dry-run` previews `cleanup`, which prunes unused mise versions, removes unused Homebrew dependencies and old files, then runs `mo clean` on macOS.
 - `mise bootstrap packages upgrade --manager brew-cask` updates mise-managed casks.

@@ -26,22 +26,13 @@ homebrew_metadata = true
 "brew-cask:tinycast" = { os = "macos" }
 "brew-cask:vlc" = { os = "macos" }
 
+[settings.dotfiles]
+root = "~/dotfiles"
+
+[dotfile_groups.config]
+target = "{{ xdg_config_home }}"
+manifest = "git"
+
 [dotfiles]
-"~/.config/mise/config.toml" = "mise/global.toml"
+"~/.zshenv" = "zshenv"
 "~/.config/claude/settings.json/shared" = { source = "claude/settings.json", merge = true }
-"~/.zshenv" = "zsh/main.zshenv"
-"~/.config/zsh" = { source = "zsh/config", mode = "symlink-each" }
-"~/.config/git/config" = "git/.gitconfig"
-"~/.config/starship.toml" = "starship/starship.toml"
-"~/.config/ghostty/themes/argonaut" = "themes/ghostty/argonaut"
-"~/.config/ghostty/config" = "ghostty/config"
-"~/.config/opencode/themes/ghostty.json" = "themes/opencode/argonaut.json"
-"~/.config/opencode/themes/argonaut.json" = "themes/opencode/argonaut.json"
-"~/.config/opencode/themes/argonaut-v2.json" = "themes/opencode/argonaut-v2.json"
-"~/.config/opencode/opencode.json" = "opencode/opencode.json"
-"~/.config/pi/agent/settings.json" = "pi/settings.json"
-"~/.config/pi/agent/themes" = "pi/themes"
-"~/.config/pi/agent/extensions" = "pi/extensions"
-"~/.config/pi/agent/mcp.json" = "pi/mcp.json"
-"~/.config/skillshare/config.yaml" = "skillshare/global.yaml"
-"~/.config/claude/statusline.sh" = "claude/statusline.sh"
