@@ -28,6 +28,7 @@ Open a new Zsh terminal.
 From `~/dotfiles`:
 
 - `upgrade` updates Homebrew packages, global mise tools and Antidote bundles.
+- `cleanup --dry-run` previews `cleanup`, which prunes unused mise versions, removes unused Homebrew dependencies and old files, then runs `mo clean` on macOS.
 - `mise bootstrap packages upgrade --manager brew-cask` updates mise-managed casks.
 - `mise dot diff` previews changes. `mise dot apply` applies them.
 - `mise use -g <tool>` adds a global tool. Review `git diff` before committing.

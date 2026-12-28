@@ -35,3 +35,19 @@ upgrade() {
     antidote update --bundles
   fi
 }
+
+cleanup() {
+  if (( $# > 1 )) || [[ $# == 1 && $1 != --dry-run ]]; then
+    print -u2 'Usage: cleanup [--dry-run]'
+    return 2
+  fi
+
+  mise prune "$@" || return $?
+  if (( $+commands[brew] )); then
+    brew autoremove "$@" || return $?
+    brew cleanup "$@" || return $?
+  fi
+  if [[ $OSTYPE == darwin* ]] && (( $+commands[mo] )); then
+    mo clean "$@"
+  fi
+}
