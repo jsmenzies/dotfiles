@@ -8,8 +8,7 @@
     "npm:pi-subagents",
     "npm:pi-mcp-adapter",
     "npm:pi-web-access",
-    "npm:pi-interactive-shell",
-    "npm:pi-powerline-melbourne"
+    "npm:pi-interactive-shell"
   ],
   "lastChangelogVersion": "1.7.0",
   "extensionChangelogVersions": {

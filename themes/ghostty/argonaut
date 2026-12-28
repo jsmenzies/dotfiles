@@ -1,0 +1,24 @@
+window-colorspace = srgb
+background = #101320
+foreground = #fefbf6
+cursor-color = #ec4130
+cursor-text = #ec4130
+selection-background = #123649
+selection-foreground = #feffff
+
+palette = 0=#2e2e2e
+palette = 1=#ff3216
+palette = 2=#b0f72e
+palette = 3=#ffca39
+palette = 4=#359fff
+palette = 5=#774fbb
+palette = 6=#4be8fe
+palette = 7=#feffff
+palette = 8=#555555
+palette = 9=#ff4144
+palette = 10=#c5f16c
+palette = 11=#ffdc63
+palette = 12=#3ea3ff
+palette = 13=#9f6bf8
+palette = 14=#92fef7
+palette = 15=#feffff
