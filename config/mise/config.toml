@@ -22,4 +22,9 @@ wrangler = { version = "latest", allow_builds = ["esbuild", "sharp", "workerd"] 
 DISABLE_AUTOUPDATER = "1"
 
 [settings]
-self_update.auto = true
+self_update.auto = "1d"
+minimum_release_age = "48h"
+minimum_release_age_excludes = ["fresh", "bun", "claude-code"]
+
+[settings.github]
+credential_command = 'gh auth token --hostname "$MISE_CREDENTIAL_HOST"'
