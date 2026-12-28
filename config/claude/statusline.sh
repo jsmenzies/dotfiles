@@ -1,6 +1,4 @@
 #!/bin/bash
-# Claude Code status line, styled after starship/starship.toml:
-#   ~/git/prhq on  main [ ] via ✻ Opus 5.5 (high) at ▰▰▱▱▱ 38% in  #212
 
 input=$(cat)
 

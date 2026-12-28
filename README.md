@@ -4,7 +4,7 @@ Zsh and development tools for Apple Silicon Macs. Requires Git, Homebrew and mis
 
 ## Bootstrap
 
-Mise and Skillshare expect the checkout at `~/dotfiles`. Review `mise.toml` and `config/mise/config.toml` before trusting the checkout.
+Skillshare expects the checkout at `~/dotfiles`. Review `mise.toml` and `config/mise/config.toml` before trusting the checkout.
 
 ```sh
 git clone https://github.com/jsmenzies/dotfiles.git ~/dotfiles
